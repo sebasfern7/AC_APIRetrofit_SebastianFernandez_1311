@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AC_APIRetrofit_SebastianFernandez_1311</string>
+    <string name="followers_placeholder">0 followers</string>
+    <string name="followers_format">%1$d followers</string>
+    <string name="playlists_title">Playlists</string>
+    <string name="playlist_no_description">Sin descripción</string>
+    <string name="error_loading_profile">No se pudo cargar el perfil.</string>
+    <string name="error_loading_playlists">No se pudieron cargar las playlists.</string>
+    <string name="favorite_album_title">Álbum favorito</string>
+    <string name="favorite_album_placeholder">Sin álbum favorito</string>
+    <string name="error_loading_album">No se pudo cargar el álbum favorito.</string>
+    <string name="create_playlist">Crear nueva playlist</string>
+    <string name="playlist_image_url_hint">URL de la imagen (opcional)</string>
+    <string name="playlist_name_hint">Nombre de la playlist</string>
+    <string name="playlist_description_hint">Descripción (opcional)</string>
+    <string name="playlist_public_label">Playlist pública</string>
+    <string name="save_playlist">Guardar playlist</string>
+    <string name="error_creating_playlist">No se pudo crear la playlist.</string>
+    <string name="playlist_created_success">Playlist creada correctamente.</string>
+</resources>
